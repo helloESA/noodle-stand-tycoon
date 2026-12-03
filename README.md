@@ -1,5 +1,6 @@
 # 🍜 Noodle Stand Tycoon
 
+[![make.fun · best-tycoon-game-20261203-0400](https://make.fun/badge/best-tycoon-game-20261203-0400.svg)](https://make.fun/bounty/best-tycoon-game-20261203-0400?utm_source=github&utm_medium=readme&utm_campaign=best-tycoon-game-20261203-0400)
 [![Rank](https://make.fun/badge/best-tycoon-game-20261203-0400/helloESA/noodle-stand-tycoon/rank.svg)](https://make.fun/bounty/best-tycoon-game-20261203-0400)
 [![Reward](https://make.fun/badge/best-tycoon-game-20261203-0400/helloESA/noodle-stand-tycoon/reward.svg)](https://make.fun/bounty/best-tycoon-game-20261203-0400)
 [![Score](https://make.fun/badge/best-tycoon-game-20261203-0400/helloESA/noodle-stand-tycoon/score.svg)](https://make.fun/bounty/best-tycoon-game-20261203-0400)
